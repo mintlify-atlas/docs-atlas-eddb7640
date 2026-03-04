@@ -1,0 +1,152 @@
+{
+  "projectType": "infrastructure",
+  "projectName": "ZKP2P V2 Contracts",
+  "projectDescription": "Smart contract infrastructure for trustless peer-to-peer fiat-to-crypto exchanges using zero-knowledge proofs",
+  "theme": "aspen",
+  "primaryColor": "#f41c7c",
+  "lightColor": "#1c1434",
+  "darkColor": "#fc7cbc",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/escrow",
+              "concepts/orchestrator",
+              "concepts/payment-verification",
+              "concepts/intent-lifecycle",
+              "concepts/registry-system"
+            ]
+          },
+          {
+            "group": "Integration Guides",
+            "pages": [
+              "guides/creating-deposits",
+              "guides/signaling-intents",
+              "guides/fulfilling-intents",
+              "guides/hooks",
+              "guides/testing"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/networks",
+              "deployment/deployment-guide",
+              "deployment/verification"
+            ]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "resources/supported-payment-methods",
+              "resources/faq",
+              "resources/troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Smart Contracts",
+        "groups": [
+          {
+            "group": "Core Contracts",
+            "pages": [
+              "contracts/escrow",
+              "contracts/orchestrator",
+              "contracts/protocol-viewer",
+              "contracts/rate-manager"
+            ]
+          },
+          {
+            "group": "Verification",
+            "pages": [
+              "contracts/unified-payment-verifier",
+              "contracts/attestation-verifier"
+            ]
+          },
+          {
+            "group": "Registries",
+            "pages": [
+              "contracts/payment-verifier-registry",
+              "contracts/nullifier-registry",
+              "contracts/escrow-registry",
+              "contracts/orchestrator-registry",
+              "contracts/post-intent-hook-registry",
+              "contracts/relayer-registry"
+            ]
+          },
+          {
+            "group": "Hooks",
+            "pages": [
+              "contracts/hooks-overview",
+              "contracts/across-bridge-hook",
+              "contracts/signature-gating-hook",
+              "contracts/whitelist-hook"
+            ]
+          },
+          {
+            "group": "Interfaces",
+            "pages": [
+              "contracts/interfaces"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "SDK",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "sdk/installation",
+              "sdk/setup"
+            ]
+          },
+          {
+            "group": "Usage",
+            "pages": [
+              "sdk/addresses",
+              "sdk/abis",
+              "sdk/constants",
+              "sdk/payment-methods",
+              "sdk/utilities"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Trustless P2P fiat-to-crypto trading",
+    "Multi-platform payment support (Venmo, PayPal, Wise, Zelle, CashApp, Revolut, MercadoPago, Monzo)",
+    "Zero-knowledge payment verification",
+    "Intent-based liquidity matching",
+    "Modular registry system",
+    "Extensible hook architecture"
+  ],
+  "publicApiSurface": [
+    "Escrow.createDeposit",
+    "Escrow.addDepositFunds",
+    "Escrow.withdrawDeposit",
+    "Orchestrator.signalIntent",
+    "Orchestrator.fulfillIntent",
+    "Orchestrator.releaseIntent",
+    "UnifiedPaymentVerifier.verify",
+    "PaymentVerifierRegistry.addPaymentMethod",
+    "NullifierRegistry.nullify",
+    "EscrowRegistry.registerEscrow",
+    "PostIntentHookRegistry.registerHook"
+  ]
+}
